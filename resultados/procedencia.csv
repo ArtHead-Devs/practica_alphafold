@@ -1,9 +1,9 @@
-Fichero,Estado HTTP,Fecha de acceso,URL
-uniprot-P02144.json,200,2026-12-01,https://rest.uniprot.org/uniprotkb/P02144.json
-uniprot-P04637.json,200,2026-12-01,https://rest.uniprot.org/uniprotkb/P04637.json
-api-P02144.json,200,2026-12-01,https://alphafold.ebi.ac.uk/api/prediction/P02144
-api-P04637.json,200,2026-12-01,https://alphafold.ebi.ac.uk/api/prediction/P04637
-AF-P02144-F1-model_v6.pdb,200,2026-12-01,https://alphafold.ebi.ac.uk/files/AF-P02144-F1-model_v6.pdb
-AF-P02144-F1-pae_v6.json,200,2026-12-01,https://alphafold.ebi.ac.uk/files/AF-P02144-F1-predicted_aligned_error_v6.json
-AF-P04637-F1-model_v6.pdb,200,2026-12-01,https://alphafold.ebi.ac.uk/files/AF-P04637-F1-model_v6.pdb
-AF-P04637-F1-pae_v6.json,200,2026-12-01,https://alphafold.ebi.ac.uk/files/AF-P04637-F1-predicted_aligned_error_v6.json
+fichero,url,fecha_acceso,http
+AF-P02144-F1_v6.pdb,https://alphafold.ebi.ac.uk/files/AF-P02144-F1-model_v6.pdb,2026-12-01,200
+AF-P02144-F1_v6_pae.json,https://alphafold.ebi.ac.uk/files/AF-P02144-F1-predicted_aligned_error_v6.json,2026-12-01,200
+AF-P04637-F1_v6.pdb,https://alphafold.ebi.ac.uk/files/AF-P04637-F1-model_v6.pdb,2026-12-01,200
+AF-P04637-F1_v6_pae.json,https://alphafold.ebi.ac.uk/files/AF-P04637-F1-predicted_aligned_error_v6.json,2026-12-01,200
+api-P02144.json,https://alphafold.ebi.ac.uk/api/prediction/P02144,2026-12-01,200
+api-P04637.json,https://alphafold.ebi.ac.uk/api/prediction/P04637,2026-12-01,200
+uniprot-P02144.json,https://rest.uniprot.org/uniprotkb/P02144.json,2026-12-01,200
+uniprot-P04637.json,https://rest.uniprot.org/uniprotkb/P04637.json,2026-12-01,200
