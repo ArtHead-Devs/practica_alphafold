@@ -1,0 +1,21 @@
+Proteína,Umbral pLDDT,Longitud mínima,Nº de tramos,% residuos en tramos,Tramo más largo
+Mioglobina,50,3,0,0.0,0
+p53,50,3,7,27.2,37
+Mioglobina,50,10,0,0.0,0
+p53,50,10,5,25.4,37
+Mioglobina,60,3,0,0.0,0
+p53,60,3,4,36.9,64
+Mioglobina,60,10,0,0.0,0
+p53,60,10,4,36.9,64
+Mioglobina,70,3,0,0.0,0
+p53,70,3,4,39.7,68
+Mioglobina,70,10,0,0.0,0
+p53,70,10,4,39.7,68
+Mioglobina,80,3,0,0.0,0
+p53,80,3,4,43.5,94
+Mioglobina,80,10,0,0.0,0
+p53,80,10,3,42.2,94
+Mioglobina,90,3,0,0.0,0
+p53,90,3,4,46.8,95
+Mioglobina,90,10,0,0.0,0
+p53,90,10,3,45.0,95
