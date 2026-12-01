@@ -36,7 +36,7 @@ En p53, el dominio de unión al ADN y la región de oligomerización tienen un p
 ├── ejercicios.ipynb       Cuaderno con las cinco fases
 ├── enunciado.md           Enunciado de la práctica
 ├── datos/                 Respuestas de UniProt y de la API de AlphaFold, ficheros PDB y PAE y su procedencia
-├── resultados/            Tablas CSV y conclusión
+├── resultados/            Tablas CSV con las métricas, la procedencia y el PAE por regiones
 ├── figuras/               Perfiles de pLDDT, tramos detectados y mapas de PAE
 ├── .gitignore
 ├── .python-version        Versión de Python
