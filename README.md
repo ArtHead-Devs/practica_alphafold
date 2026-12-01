@@ -13,9 +13,9 @@ Práctica de la asignatura **Bioinformática** (Bloque 3, estructural). Análisi
 | --- | --- | --- |
 | 1 | Exploración biológica y estructural | Identifica las dos proteínas con UniProt, resume su función y sus anotaciones y formula la hipótesis (H1: p53 tiene muchos más residuos de baja confianza, en tramos largos; H2: regiones con pLDDT alto pueden tener un PAE relativo alto) |
 | 2 | Obtención y procesamiento | Consulta la API de AlphaFold DB, elige el modelo de la secuencia canónica completa, descarga PDB y PAE, registra la procedencia, lee el factor B (pLDDT) con el Cα de cada residuo y pasa los controles de calidad |
-| 3 | Análisis de pLDDT | Media, mediana y porcentaje por banda, perfiles, histograma y el detector de tramos con pLDDT < 70 (≥ 3 residuos, con pruebas sintéticas). Se cruza con las regiones desordenadas de UniProt |
+| 3 | Análisis de pLDDT | Media, mediana y porcentaje por banda, perfil y el detector de tramos con pLDDT < 70 (≥ 3 residuos, con pruebas sintéticas). Se cruza con las regiones desordenadas de UniProt |
 | 4 | Análisis matricial del PAE | Comprueba la matriz, dibuja los mapas con la misma escala, calcula el PAE medio dentro y entre el dominio de unión al ADN (102-292) y la región de oligomerización (325-356) de p53, y lo relaciona con el pLDDT |
-| 5 | Integración | Tabla resumen, síntesis de 200 a 300 palabras, reflexión sobre confianza estimada frente a error medido y, como ampliación voluntaria, sensibilidad del detector al umbral |
+| 5 | Integración | Síntesis de 200 a 300 palabras y reflexión sobre confianza estimada frente a error medido |
 
 ## Resultados principales
 
