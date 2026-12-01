@@ -1,0 +1,20 @@
+[project]
+name = "practica-alphafold"
+version = "0.1.0"
+description = "Practica AlphaFold: hasta que punto podemos confiar en las predicciones (pLDDT y PAE de mioglobina y p53)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "biopython>=1.84",
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "requests>=2.32",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29",
+    "nbconvert>=7.16",
+    "nbformat>=5.10",
+]
