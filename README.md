@@ -16,6 +16,7 @@ Práctica de la asignatura **Bioinformática** (Bloque 3, estructural). Análisi
 | 3 | Análisis de pLDDT | Media, mediana y porcentaje por banda, perfil y el detector de tramos con pLDDT < 70 (≥ 3 residuos, con pruebas sintéticas). Se cruza con las regiones desordenadas de UniProt |
 | 4 | Análisis matricial del PAE | Comprueba la matriz, dibuja los mapas con la misma escala, calcula el PAE medio dentro y entre el dominio de unión al ADN (102-292) y la región de oligomerización (325-356) de p53, y lo relaciona con el pLDDT |
 | 5 | Integración | Síntesis de 200 a 300 palabras y reflexión sobre confianza estimada frente a error medido |
+| Ampliación | Sensibilidad y comparación experimental | Repite el detector con umbrales de 50 a 90 (`resultados/sensibilidad-umbral.csv`) y plantea, sin ejecutarlo, cómo compararlo con una estructura de RCSB PDB |
 
 ## Resultados principales
 
